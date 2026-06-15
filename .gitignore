@@ -24,3 +24,18 @@ backups/
 
 # Sisyphus tooling artifacts
 .sisyphus/
+
+# SQLite WAL/SHM sidecar files
+*.db-shm
+*.db-wal
+
+# Local runtime artifacts & backups
+.coverage
+logs/
+demo.db.backup.*
+*.patch
+
+# Local machine-specific configs (contain absolute paths)
+.codex/
+client-configs/
+start_mcp.sh
